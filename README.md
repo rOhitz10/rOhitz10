@@ -11,15 +11,6 @@
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="Color Divider">
 </div>
 
-<!-- ===== ENHANCED SNAKE ANIMATION WITH GLOW EFFECT ===== -->
-<div align="center">
-  <!-- Enhanced Snake with Glow -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
-    <img alt="Enhanced Snake Animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" style="filter: drop-shadow(0 0 10px rgba(99,102,241,0.5))" />
-  </picture>
-</div>
 
 <!-- ===== ANIMATED MATRIX RAIN EFFECT ===== -->
 <div align="center">
