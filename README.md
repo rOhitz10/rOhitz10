@@ -1,7 +1,3 @@
-<!-- ===== PREMIUM ANIMATED HEADER ===== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6,12,18,24&height=220&section=header&text=Welcome%20to%20my%20Digital%20Universe&fontSize=42&fontColor=a855f7&fontAlignY=35&animation=twinkling&desc=Where%20Code%20Meets%20Creativity&descSize=18&descAlignY=55&descAlign=50&stroke=6366f1&strokeWidth=0.5" width="100%" alt="Premium Header"/>
-</div>
 
 <!-- ===== ANIMATED GLITCH TITLE ===== -->
 <h1 align="center">
@@ -17,19 +13,12 @@
 
 <!-- ===== ENHANCED SNAKE ANIMATION WITH GLOW EFFECT ===== -->
 <div align="center">
-  <h3>🐍 Watch My Contributions Come Alive! 🐍</h3>
-  
   <!-- Enhanced Snake with Glow -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
     <img alt="Enhanced Snake Animation" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" style="filter: drop-shadow(0 0 10px rgba(99,102,241,0.5))" />
   </picture>
-  
-  <!-- Animated Snake Description -->
-  <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=500&color=A855F7&center=true&vCenter=true&width=450&lines=%F0%9F%90%8D+The+snake+eats+my+contributions+daily!;🌟+Watch+it+grow+and+glow!;⚡+Code+%2B+Consistency+%3D+Growth" alt="Snake Description" />
-  </p>
 </div>
 
 <!-- ===== ANIMATED MATRIX RAIN EFFECT ===== -->
